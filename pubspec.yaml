@@ -1,0 +1,24 @@
+name: sms_getter
+description: A Flutter plugin to read SMS messages from Android devices
+version: 1.0.0
+homepage: https://github.com/yourusername/sms_getter
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.sms_getter
+        pluginClass: SmsGetterPlugin
