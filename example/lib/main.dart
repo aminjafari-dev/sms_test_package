@@ -209,8 +209,8 @@ class _SmsHomePageState extends State<SmsHomePage> {
             child: _messages.isNotEmpty
                 ? _buildMessagesList()
                 : _conversations.isNotEmpty
-                ? _buildConversationsList()
-                : const Center(child: Text('No data to display')),
+                    ? _buildConversationsList()
+                    : const Center(child: Text('No data to display')),
           ),
         ],
       ),
@@ -305,4 +305,3 @@ class _SmsHomePageState extends State<SmsHomePage> {
     }
   }
 }
-

@@ -178,4 +178,3 @@ class SmsGetterException implements Exception {
   @override
   String toString() => 'SmsGetterException: $message';
 }
-
